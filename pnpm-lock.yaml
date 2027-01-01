@@ -41,21 +41,21 @@ importers:
 
   packages/workers/auth:
     specifiers:
-      '@cfworker/json-schema': 1.12.3
+      '@cfworker/json-schema': 4.6.1
       '@tuxsnct/workers-module-auth': workspace:2.3.0
       worktop: 0.7.3
     dependencies:
-      '@cfworker/json-schema': 1.12.3
+      '@cfworker/json-schema': 4.6.1
       '@tuxsnct/workers-module-auth': link:../../modules/auth
       worktop: 0.7.3
 
   packages/workers/blog:
     specifiers:
-      '@cfworker/json-schema': 1.12.3
+      '@cfworker/json-schema': 4.6.1
       '@tuxsnct/workers-module-auth': workspace:2.3.0
       worktop: 0.7.3
     dependencies:
-      '@cfworker/json-schema': 1.12.3
+      '@cfworker/json-schema': 4.6.1
       '@tuxsnct/workers-module-auth': link:../../modules/auth
       worktop: 0.7.3
 
@@ -399,8 +399,8 @@ packages:
     resolution: {integrity: sha512-0hYQ8SB4Db5zvZB4axdMHGwEaQjkZzFjQiN9LVYvIFB2nSUHW9tYpxWriPrWDASIxiaXax83REcLxuSdnGPZtw==}
     dev: true
 
-  /@cfworker/json-schema/1.12.3:
-    resolution: {integrity: sha512-L27wX0PkCGKadJeNqfpiLrXSfbLoC7xTmnF9OImA3Zr6Vtd9BeZGEOa5SKEzeS+ukkFUtN98Pz77vdEfobeTFg==}
+  /@cfworker/json-schema/4.6.1:
+    resolution: {integrity: sha512-LIEnWB9ZhSS1iKFrxKUuNwHLv1+kCojBHWks9p1+oG46fYeSoha6su3+csd3CfflNy5dTqS7eGpjMQSeiHu4yA==}
     dev: false
 
   /@cloudflare/workers-types/3.14.0:
